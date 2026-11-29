@@ -137,11 +137,11 @@ I'm a developer and founder exploring the space between **AI, useful software, a
 <!-- ACTIVITY:START -->
 | 公开项目 | 最近推送（UTC） |
 | :--- | :--- |
+| [VoiceBridge](https://github.com/zhengsuanfa/VoiceBridge) | 2026-11-28 |
 | [pingxing_jing](https://github.com/zhengsuanfa/pingxing_jing) | 2026-08-01 |
 | [RBTI](https://github.com/zhengsuanfa/RBTI) | 2026-05-21 |
 | [Hackathon_Review](https://github.com/zhengsuanfa/Hackathon_Review) | 2026-04-23 |
 | [AI-Cyber-Sentinel](https://github.com/zhengsuanfa/AI-Cyber-Sentinel) | 2026-03-30 |
-| [agent-vault](https://github.com/zhengsuanfa/agent-vault) | 2026-03-19 |
 <!-- ACTIVITY:END -->
 
 <sub>此区域由 GitHub Actions 每日同步公开仓库数据；语言按原创仓库的主要语言统计，不代表熟练度。日期使用 UTC。</sub>
