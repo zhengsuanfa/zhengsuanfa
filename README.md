@@ -137,9 +137,9 @@ I'm a developer and founder exploring the space between **AI, useful software, a
 <!-- ACTIVITY:START -->
 | 公开项目 | 最近推送（UTC） |
 | :--- | :--- |
+| [VoiceBridge](https://github.com/zhengsuanfa/VoiceBridge) | 2026-12-02 |
 | [premium-site-forge](https://github.com/zhengsuanfa/premium-site-forge) | 2026-11-30 |
 | [FixedScreen](https://github.com/zhengsuanfa/FixedScreen) | 2026-11-30 |
-| [VoiceBridge](https://github.com/zhengsuanfa/VoiceBridge) | 2026-11-30 |
 | [pingxing_jing](https://github.com/zhengsuanfa/pingxing_jing) | 2026-08-01 |
 | [RBTI](https://github.com/zhengsuanfa/RBTI) | 2026-05-21 |
 <!-- ACTIVITY:END -->
